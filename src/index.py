@@ -29,7 +29,5 @@
 # :maxdepth: 1
 #
 # clr_process
-# clr_optimization
 # mrssr_process
-# mrssr_optimization
 # ```
