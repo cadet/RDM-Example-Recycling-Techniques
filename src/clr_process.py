@@ -67,7 +67,7 @@ eluent = Inlet(component_system, name='eluent')
 eluent.c = [0, 0]
 
 pump = Cstr(component_system, name='pump')
-pump.V = 1e-9
+pump.init_liquid_volume = 1e-9
 
 column = LumpedRateModelWithoutPores(component_system, name='column')
 column.binding_model = binding_model

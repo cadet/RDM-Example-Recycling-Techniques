@@ -64,7 +64,7 @@ eluent = Inlet(component_system, name='eluent')
 eluent.c = [0, 0]
 
 tank = Cstr(component_system, name='tank')
-tank.V = 0.001
+tank.init_liquid_volume = 0.001
 tank.c = [10, 10]
 
 column = LumpedRateModelWithoutPores(component_system, name='column')
